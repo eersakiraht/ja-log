@@ -1,4 +1,4 @@
-# ja-log
+# ja log
 
 A personal log of my nihongo study. A running record of progress, notes, and milestones for N5
 
