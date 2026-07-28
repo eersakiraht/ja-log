@@ -17,8 +17,16 @@ Characters that are easy to confuse and worth revisiting:
 
 ## Handwriting practice
 
-_Photo of handwritten practice to be added here._
+Handwritten practice covering all 214 characters. A representative sheet from each set is shown below; the full set is in this folder.
 
-## Notes
+### Hiragana
+![Handwritten hiragana practice](./hiragana-01.jpg)
 
-_Stroke-order notes, mnemonics, and practice observations go here._
+### Katakana
+![Handwritten katakana practice](./katakana-01.jpg)
+
+## Hiragana test
+![Hiragana test](./hiragana%20test.jpeg)
+
+## Katakana test
+![Katakana test](./katakana%20test.jpeg)
